@@ -1,6 +1,161 @@
 {
   "tweets": [
     {
+      "id": "2127649979397525698",
+      "text": "Are you sure one of the TPUs isn't failing you right now. Better check",
+      "created_at": "2026-12-01T06:24:19.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649979397525698",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "local0ptimist",
+        "id": "",
+        "text": "sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis",
+        "created_at": "2026-11-30T15:45:11.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127649353124954552",
+      "text": "Plenty of time",
+      "created_at": "2026-12-01T06:21:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649353124954552",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "Voelori",
+        "id": "",
+        "text": "Tibo what the fuck",
+        "created_at": "2026-12-01T06:18:17.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127649228642279840",
+      "text": "Nice thumb you've got there",
+      "created_at": "2026-12-01T06:21:20.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649228642279840",
+      "author_verified": true,
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "post",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "created_at": "2026-12-01T06:13:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "author_verified": true,
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "post",
+      "foundVia": "timeline-browser",
+      "first_seen": "2026-12-01T10:03:00.239Z",
+      "translation": {
+        "text": "全球额度重置：明天太平洋标准时间下午 4 点左右。我们又回来了。",
+        "sourceHash": "d9425fa3943bbad5b13749d6027ddd0e004d283522e93b173970d8bf04dcba48",
+        "language": "zh-CN",
+        "provider": "agent"
+      }
+    },
+    {
+      "id": "2127632122823549130",
+      "text": "Should we rebrand Codex to Cursor",
+      "created_at": "2026-12-01T05:13:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "author_verified": true,
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "post",
+      "foundVia": "timeline-browser",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127631648766488900",
+      "text": "Let's go. Welcome!!",
+      "created_at": "2026-12-01T05:11:29.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631648766488900",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "rickyfm",
+        "id": "",
+        "text": "Today is my first day at OpenAI ✨",
+        "created_at": "2026-11-30T17:26:04.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127631427714113678",
+      "text": "Strawberry?",
+      "created_at": "2026-12-01T05:10:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631427714113678",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "willdepue",
+        "id": "",
+        "text": "guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever",
+        "created_at": "2026-11-30T08:56:56.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127631076126507144",
+      "text": "Congrats!",
+      "created_at": "2026-12-01T05:09:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631076126507144",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "laurensdp",
+        "id": "",
+        "text": "Four years ago today, ChatGPT launched, and AI started reading everything we type. Today we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM. Your prompt and the answer stay encrypted the entire time, even while the model works on them. Nobody but",
+        "created_at": "2026-11-30T14:03:34.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
+      "id": "2127630384460668973",
+      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "created_at": "2026-12-01T05:06:27.000Z",
+      "url": "https://x.com/thsottiaux/status/2127630384460668973",
+      "author_verified": true,
+      "quotedTweet": {
+        "account": "OpenAIDevs",
+        "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a @github or @gitlab repo.",
+        "created_at": "2026-11-30T22:49:04.000Z",
+        "relation": "quote"
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "post",
+      "foundVia": "timeline-browser",
+      "first_seen": "2026-12-01T10:03:00.239Z"
+    },
+    {
       "id": "2125853628250599730",
       "text": "Banked reset is online",
       "created_at": "2026-11-26T07:26:16.000Z",
@@ -12501,7 +12656,7 @@
       "first_seen": "2026-09-22T03:16:19.218Z"
     }
   ],
-  "updated_at": "2026-11-28T10:11:10.629Z",
+  "updated_at": "2026-12-01T10:03:00.243Z",
   "source": "browser",
   "coverage_since": "2026-10-24T06:06:16.000Z"
 }

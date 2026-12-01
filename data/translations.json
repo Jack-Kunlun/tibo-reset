@@ -754,5 +754,11 @@
     "text": "储备额度重置已上线",
     "language": "zh-CN",
     "provider": "agent"
+  },
+  "2127647342405054646": {
+    "sourceHash": "d9425fa3943bbad5b13749d6027ddd0e004d283522e93b173970d8bf04dcba48",
+    "text": "全球额度重置：明天太平洋标准时间下午 4 点左右。我们又回来了。",
+    "language": "zh-CN",
+    "provider": "agent"
   }
 }

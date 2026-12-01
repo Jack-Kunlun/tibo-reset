@@ -4,7 +4,7 @@
     "first_at": "2025-09-17T04:02:52.000Z",
     "last_at": "2026-10-25T06:06:16.000Z",
     "last_text": "It is all propagated. Enjoy some mad codexing tomorrow. Fun week ahead too. https://t.co/qOrzwSeIZZ https://t.co/xKaK95EAly",
-    "days_since_last": 34.1700787037037,
+    "days_since_last": 37.16440287037037,
     "avg_interval_days": 6.201318376068373,
     "median_interval_days": 3.011273148148148,
     "sd_interval_days": 10.358045775625218,
@@ -14,55 +14,31 @@
     "reset_count": 59,
     "hit_within_avg": 0.7230769230769231
   },
-  "generated_at": "2026-11-28T10:11:10.921Z",
+  "generated_at": "2026-12-01T10:03:00.529Z",
   "collect": {
-    "mode": "full",
+    "mode": "incremental",
     "source": "browser",
-    "stoppedBy": "floor",
-    "newTweets": 0,
+    "stoppedBy": "known",
+    "newTweets": 9,
     "knownCount": 693,
     "reply": {
-      "mode": "full",
-      "stoppedBy": "floor",
+      "mode": "incremental",
+      "stoppedBy": "known",
       "loggedIn": true,
-      "oldest": "2026-10-23T23:12:31.000Z",
-      "steps": 190,
-      "harvested": 195,
-      "withContext": 149,
+      "oldest": "2026-11-24T22:19:42.000Z",
+      "steps": 13,
+      "harvested": 12,
+      "withContext": 11,
       "authorsMissing": 0
     },
     "replyError": null,
     "fullText": {
-      "candidates": 13,
-      "attempted": 12,
-      "fetched": 12,
-      "skipped": 1,
+      "candidates": 2,
+      "attempted": 2,
+      "fetched": 2,
+      "skipped": 0,
       "missingReplyContext": [],
       "scanned": [
-        {
-          "id": "2115273253711409208",
-          "length": 22,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": true,
-          "replyContextStatus": "verified"
-        },
-        {
-          "id": "2114237083652882932",
-          "length": 75,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": true,
-          "replyContextStatus": "verified"
-        },
-        {
-          "id": "2114200291319124163",
-          "length": 15,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": true,
-          "replyContextStatus": "verified"
-        },
         {
           "id": "2125784147889393806",
           "length": 599,
@@ -78,91 +54,17 @@
           "networkMetadataStatus": "verified",
           "needsReplyContext": false,
           "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2123557171321561133",
-          "length": 504,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2123556256392847657",
-          "length": 337,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2123175166519992652",
-          "length": 297,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2122929634916679820",
-          "length": 612,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2117283124833055196",
-          "length": 271,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2115850175868727621",
-          "length": 521,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
-        },
-        {
-          "id": "2115588390414581916",
-          "length": 273,
-          "showMore": false,
-          "networkMetadataStatus": "verified",
-          "needsReplyContext": false,
-          "replyContextStatus": "not-required"
         }
       ]
     },
-    "fullScan": {
-      "complete": true,
-      "reason": null,
-      "requestedSince": "2026-10-24T06:06:16.000Z",
-      "main": {
-        "complete": true,
-        "loggedIn": true,
-        "mode": "full",
-        "stoppedBy": "floor",
-        "oldest": "2026-10-24T03:41:04.000Z"
-      },
-      "reply": {
-        "complete": true,
-        "loggedIn": true,
-        "mode": "full",
-        "stoppedBy": "floor",
-        "oldest": "2026-10-23T23:12:31.000Z"
-      }
-    }
+    "fullScan": null
   },
   "history": {
     "added": 0,
     "updated": 0,
     "removed": 0,
     "upstreamCount": 74,
-    "refreshedAt": "2026-11-28T10:02:02.857Z",
+    "refreshedAt": "2026-12-01T10:02:27.531Z",
     "error": null,
     "confirmedAdded": 0,
     "confirmedUpdated": 0,
