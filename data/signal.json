@@ -1,11 +1,11 @@
 {
   "level": "explicit",
   "program": null,
-  "generatedAt": "2026-12-01T10:03:00.272Z",
-  "checkedTweets": 500,
+  "generatedAt": "2026-12-02T10:11:13.311Z",
+  "checkedTweets": 492,
   "lookbackDays": 60,
-  "windowFrom": "2026-10-02T10:03:00.272Z",
-  "windowTo": "2026-12-01T10:03:00.272Z",
+  "windowFrom": "2026-10-03T10:11:13.311Z",
+  "windowTo": "2026-12-02T10:11:13.311Z",
   "sourceZone": "America/Los_Angeles",
   "sourceZoneLabel": "太平洋时间",
   "userZone": "Asia/Shanghai",
@@ -13,56 +13,56 @@
     "a": {
       "label": "北京时间",
       "zone": "Asia/Shanghai",
-      "date": "2026.12.01",
-      "weekday": "周二",
-      "time": "18:03",
-      "text": "2026.12.01（周二）18:03",
+      "date": "2026.12.02",
+      "weekday": "周三",
+      "time": "18:11",
+      "text": "2026.12.02（周三）18:11",
       "offset": "UTC+8"
     },
     "b": {
       "label": "Tibo 当地时间",
       "zone": "America/Los_Angeles",
-      "date": "2026.12.01",
-      "weekday": "周二",
-      "time": "02:03",
-      "text": "2026.12.01（周二）02:03",
+      "date": "2026.12.02",
+      "weekday": "周三",
+      "time": "02:11",
+      "text": "2026.12.02（周三）02:11",
       "offset": "UTC-8"
     },
     "diffHours": 16,
     "diffText": "北京时间比 Tibo 当地时间快 16 小时"
   },
   "latest": {
-    "id": "2127649979397525698",
+    "id": "2128040464645542323",
     "account": "thsottiaux",
-    "text": "Are you sure one of the TPUs isn't failing you right now. Better check",
-    "createdAt": "2026-12-01T06:24:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "text": "wonder where this one is going",
+    "createdAt": "2026-12-02T08:15:58.000Z",
+    "url": "https://x.com/thsottiaux/status/2128040464645542323",
     "reasons": [
-      "上下文：回复 @local0ptimist「sorry to say this but now that i wor…」"
+      "上下文：回复 @_samirism「new destinations loading ...…」"
     ],
     "viaContext": false,
     "inReplyTo": {
-      "account": "local0ptimist",
+      "account": "_samirism",
       "id": "",
-      "text": "sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis"
+      "text": "new destinations loading ..."
     },
     "createdZones": {
       "a": {
         "label": "北京时间",
         "zone": "Asia/Shanghai",
-        "date": "2026.12.01",
-        "weekday": "周二",
-        "time": "14:24",
-        "text": "2026.12.01（周二）14:24",
+        "date": "2026.12.02",
+        "weekday": "周三",
+        "time": "16:15",
+        "text": "2026.12.02（周三）16:15",
         "offset": "UTC+8"
       },
       "b": {
         "label": "Tibo 当地时间",
         "zone": "America/Los_Angeles",
-        "date": "2026.11.30",
-        "weekday": "周一",
-        "time": "22:24",
-        "text": "2026.11.30（周一）22:24",
+        "date": "2026.12.02",
+        "weekday": "周三",
+        "time": "00:15",
+        "text": "2026.12.02（周三）00:15",
         "offset": "UTC-8"
       },
       "diffText": "北京时间比 Tibo 当地时间快 16 小时"
@@ -75,13 +75,14 @@
   },
   "signals": [
     {
-      "id": "2127647342405054646",
+      "id": "2127987172976529572",
       "account": "thsottiaux",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "createdAt": "2026-12-01T06:13:50.000Z",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+      "createdAt": "2026-12-02T04:44:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
       "reasons": [
         "命中重置词 reset",
+        "命中「新额度」类词 fresh/new/top up",
         "含未来语气"
       ],
       "viaContext": false,
@@ -90,73 +91,73 @@
         "a": {
           "label": "北京时间",
           "zone": "Asia/Shanghai",
-          "date": "2026.12.01",
-          "weekday": "周二",
-          "time": "14:13",
-          "text": "2026.12.01（周二）14:13",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "12:44",
+          "text": "2026.12.02（周三）12:44",
           "offset": "UTC+8"
         },
         "b": {
           "label": "Tibo 当地时间",
           "zone": "America/Los_Angeles",
-          "date": "2026.11.30",
-          "weekday": "周一",
-          "time": "22:13",
-          "text": "2026.11.30（周一）22:13",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "20:44",
+          "text": "2026.12.01（周二）20:44",
           "offset": "UTC-8"
         },
         "diffText": "北京时间比 Tibo 当地时间快 16 小时"
       },
       "level": "explicit",
       "rejected": null,
-      "intent": 3,
-      "timeWord": "4pm",
+      "intent": 4,
+      "timeWord": "tomorrow",
       "timeNote": null,
-      "precision": "instant",
+      "precision": "day",
       "candidateWindow": null,
       "window": {
-        "from": "2026-12-02T00:00:00.000Z",
-        "to": "2026-12-02T00:59:00.000Z",
-        "dayNum": 20788,
-        "fromTs": 1796169600000,
-        "toTs": 1796173140000,
+        "from": "2026-12-02T08:00:00.000Z",
+        "to": "2026-12-03T07:59:00.000Z",
+        "dayNum": 20789,
+        "fromTs": 1796198400000,
+        "toTs": 1796284740000,
         "userFrom": {
           "y": "2026",
           "m": "12",
           "d": "02",
-          "hh": "08",
+          "hh": "16",
           "mm": "00",
           "weekdayCN": "周三"
         },
-        "sourceZone": "2026.12.01（周二）16:00",
-        "userZone": "2026.12.02（周三）08:00",
-        "openText": "2026.12.02（周三）08:00",
-        "rangeNote": "",
-        "crossesUserDay": false,
+        "sourceZone": "2026.12.02（周三） 全天",
+        "userZone": "2026.12.02（周三）16:00 起",
+        "openText": "2026.12.02（周三）16:00",
+        "rangeNote": "窗口到北京 2026.12.03（周四）15:59 为止",
+        "crossesUserDay": true,
         "zones": {
           "a": {
             "label": "北京时间",
             "zone": "Asia/Shanghai",
             "date": "2026.12.02",
             "weekday": "周三",
-            "time": "08:00",
-            "text": "2026.12.02（周三）08:00",
+            "time": "16:00",
+            "text": "2026.12.02（周三）16:00",
             "offset": "UTC+8"
           },
           "b": {
             "label": "Tibo 当地时间",
             "zone": "America/Los_Angeles",
-            "date": "2026.12.01",
-            "weekday": "周二",
-            "time": "16:00",
-            "text": "2026.12.01（周二）16:00",
+            "date": "2026.12.02",
+            "weekday": "周三",
+            "time": "00:00",
+            "text": "2026.12.02（周三）00:00",
             "offset": "UTC-8"
           },
           "diffHours": 16,
           "diffText": "北京时间比 Tibo 当地时间快 16 小时"
         }
       },
-      "confidence": 0.69
+      "confidence": 0.7699999999999999
     },
     {
       "id": "2125299248782778588",
@@ -898,46 +899,6 @@
       "occurredAt": "2026-10-07T03:35:09.000Z",
       "window": null,
       "confidence": 0.6799999999999999
-    },
-    {
-      "id": "2106131810921136451",
-      "account": "thsottiaux",
-      "text": "Reset all propagated. Enjoy. https://t.co/GaVJhbptR0",
-      "createdAt": "2026-10-02T21:18:48.000Z",
-      "url": "https://x.com/thsottiaux/status/2106131810921136451",
-      "reasons": [
-        "命中重置词 reset",
-        "命中「重置已完成」句式（reset all propagated 等）"
-      ],
-      "viaContext": false,
-      "inReplyTo": null,
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.03",
-          "weekday": "周六",
-          "time": "05:18",
-          "text": "2026.10.03（周六）05:18",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.02",
-          "weekday": "周五",
-          "time": "14:18",
-          "text": "2026.10.02（周五）14:18",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "occurred",
-      "rejected": null,
-      "intent": 3,
-      "occurredAt": "2026-10-02T21:18:48.000Z",
-      "window": null,
-      "confidence": 0.7999999999999999
     }
   ],
   "hints": [
@@ -1250,7 +1211,7 @@
         "from": "2026-11-12T08:00:00.000Z",
         "to": "2026-11-13T07:59:00.000Z",
         "why": "past",
-        "checkedAt": "2026-12-01T10:03:00.272Z"
+        "checkedAt": "2026-12-02T10:11:13.311Z"
       }
     },
     {
@@ -1821,7 +1782,7 @@
         "from": "2026-10-29T07:00:00.000Z",
         "to": "2026-10-30T06:59:00.000Z",
         "why": "past",
-        "checkedAt": "2026-12-01T10:03:00.272Z"
+        "checkedAt": "2026-12-02T10:11:13.311Z"
       }
     },
     {
@@ -3420,109 +3381,6 @@
         "spec": 86,
         "note": null
       }
-    },
-    {
-      "id": "2106257453679808676",
-      "account": "thsottiaux",
-      "text": "Hey now. You don’t know what we’re releasing next week",
-      "createdAt": "2026-10-03T05:38:03.000Z",
-      "url": "https://x.com/thsottiaux/status/2106257453679808676",
-      "reasons": [
-        "含未来语气",
-        "含发布/宣传语境（下调置信度）",
-        "上下文：回复 @poteto「I thought you had 6 months?…」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "poteto",
-        "id": "",
-        "text": "I thought you had 6 months?"
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.03",
-          "weekday": "周六",
-          "time": "13:38",
-          "text": "2026.10.03（周六）13:38",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.02",
-          "weekday": "周五",
-          "time": "22:38",
-          "text": "2026.10.02（周五）22:38",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "hint",
-      "rejected": "含时间表达「next week」但没有额度相关词，不作为重置信号",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": {
-        "word": "next week",
-        "precision": "week",
-        "from": "2026-10-05T07:00:00.000Z",
-        "to": "2026-10-12T06:59:00.000Z",
-        "dayNum": null,
-        "spec": 40,
-        "note": null
-      }
-    },
-    {
-      "id": "2106239912932692085",
-      "account": "thsottiaux",
-      "text": "Yeah no, that was my bad for not propagating it at 10am quite perfectly. This is something that will be better planned next time, apologies.",
-      "createdAt": "2026-10-03T04:28:21.000Z",
-      "url": "https://x.com/thsottiaux/status/2106239912932692085",
-      "reasons": [
-        "含未来语气",
-        "上下文：回复 @_architected「i've started hating this reset bulls…」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "_architected",
-        "id": "",
-        "text": "i've started hating this reset bullshit so fucking much. - so i have a reset coming on Sunday anyway, with about 30% left. - they announce that the reset will happen on Friday @ 10 am. - ok, i don't want to lose my 30%, so i spin up Astra and use it for some big refactoring work"
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.03",
-          "weekday": "周六",
-          "time": "12:28",
-          "text": "2026.10.03（周六）12:28",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.02",
-          "weekday": "周五",
-          "time": "21:28",
-          "text": "2026.10.02（周五）21:28",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "hint",
-      "rejected": "含时间表达「10am」但没有额度相关词，不作为重置信号",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": {
-        "word": "10am",
-        "precision": "instant",
-        "from": "2026-10-03T17:00:00.000Z",
-        "to": "2026-10-03T17:59:00.000Z",
-        "dayNum": 20729,
-        "spec": 96,
-        "note": null
-      }
     }
   ],
   "activeHints": [],
@@ -3866,6 +3724,109 @@
       "clockHints": [],
       "status": "overdue",
       "statusLabel": "预告窗口已结束，落地待核实"
+    },
+    {
+      "level": "explicit",
+      "manual": false,
+      "day": null,
+      "precision": "instant",
+      "window": {
+        "from": "2026-12-02T00:00:00.000Z",
+        "to": "2026-12-02T00:59:00.000Z",
+        "dayNum": 20788,
+        "fromTs": 1796169600000,
+        "toTs": 1796173140000,
+        "userFrom": {
+          "y": "2026",
+          "m": "12",
+          "d": "02",
+          "hh": "08",
+          "mm": "00",
+          "weekdayCN": "周三"
+        },
+        "sourceZone": "2026.12.01（周二）16:00",
+        "userZone": "2026.12.02（周三）08:00",
+        "openText": "2026.12.02（周三）08:00",
+        "rangeNote": "",
+        "crossesUserDay": false,
+        "zones": {
+          "a": {
+            "label": "北京时间",
+            "zone": "Asia/Shanghai",
+            "date": "2026.12.02",
+            "weekday": "周三",
+            "time": "08:00",
+            "text": "2026.12.02（周三）08:00",
+            "offset": "UTC+8"
+          },
+          "b": {
+            "label": "Tibo 当地时间",
+            "zone": "America/Los_Angeles",
+            "date": "2026.12.01",
+            "weekday": "周二",
+            "time": "16:00",
+            "text": "2026.12.01（周二）16:00",
+            "offset": "UTC-8"
+          },
+          "diffHours": 16,
+          "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+        },
+        "precision": "instant"
+      },
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "reasons": [
+        "命中重置词 reset",
+        "含未来语气"
+      ],
+      "timeNote": "",
+      "createdAt": "2026-12-01T06:13:50.000Z",
+      "createdZones": {
+        "a": {
+          "label": "北京时间",
+          "zone": "Asia/Shanghai",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "14:13",
+          "text": "2026.12.01（周二）14:13",
+          "offset": "UTC+8"
+        },
+        "b": {
+          "label": "Tibo 当地时间",
+          "zone": "America/Los_Angeles",
+          "date": "2026.11.30",
+          "weekday": "周一",
+          "time": "22:13",
+          "text": "2026.11.30（周一）22:13",
+          "offset": "UTC-8"
+        },
+        "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+      },
+      "sources": 1,
+      "evidence": [
+        {
+          "id": "2127647342405054646",
+          "createdAt": "2026-12-01T06:13:50.000Z",
+          "text": "Global reset tomorrow around 4pm PST. We're so back",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646",
+          "via": "原创",
+          "weight": "hard",
+          "contributes": "承诺了这一天",
+          "timeWord": "4pm",
+          "precision": "instant",
+          "ambiguous": false,
+          "note": null,
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-02T00:59:00.000Z"
+        }
+      ],
+      "counts": {
+        "hard": 1,
+        "soft": 0
+      },
+      "clockHints": [],
+      "status": "overdue",
+      "statusLabel": "预告窗口已结束，落地待核实"
     }
   ],
   "accountObservations": [
@@ -3887,6 +3848,175 @@
     "sourceLabel": "维护者账号实测"
   },
   "rejected": [
+    {
+      "id": "2128040464645542323",
+      "account": "thsottiaux",
+      "text": "wonder where this one is going",
+      "createdAt": "2026-12-02T08:15:58.000Z",
+      "url": "https://x.com/thsottiaux/status/2128040464645542323",
+      "reasons": [
+        "上下文：回复 @_samirism「new destinations loading ...…」"
+      ],
+      "viaContext": false,
+      "inReplyTo": {
+        "account": "_samirism",
+        "id": "",
+        "text": "new destinations loading ..."
+      },
+      "createdZones": {
+        "a": {
+          "label": "北京时间",
+          "zone": "Asia/Shanghai",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "16:15",
+          "text": "2026.12.02（周三）16:15",
+          "offset": "UTC+8"
+        },
+        "b": {
+          "label": "Tibo 当地时间",
+          "zone": "America/Los_Angeles",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "00:15",
+          "text": "2026.12.02（周三）00:15",
+          "offset": "UTC-8"
+        },
+        "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+      },
+      "level": "none",
+      "rejected": "无额度相关词",
+      "intent": 0,
+      "window": null,
+      "candidateWindow": null
+    },
+    {
+      "id": "2127989535388917983",
+      "account": "thsottiaux",
+      "text": "Would be funny",
+      "createdAt": "2026-12-02T04:53:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2127989535388917983",
+      "reasons": [
+        "上下文：回复 @OfficialLoganK「yes and GPT to Neon…」"
+      ],
+      "viaContext": false,
+      "inReplyTo": {
+        "account": "OfficialLoganK",
+        "id": "",
+        "text": "yes and GPT to Neon"
+      },
+      "createdZones": {
+        "a": {
+          "label": "北京时间",
+          "zone": "Asia/Shanghai",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "12:53",
+          "text": "2026.12.02（周三）12:53",
+          "offset": "UTC+8"
+        },
+        "b": {
+          "label": "Tibo 当地时间",
+          "zone": "America/Los_Angeles",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "20:53",
+          "text": "2026.12.01（周二）20:53",
+          "offset": "UTC-8"
+        },
+        "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+      },
+      "level": "none",
+      "rejected": "无额度相关词",
+      "intent": 0,
+      "window": null,
+      "candidateWindow": null
+    },
+    {
+      "id": "2127981425240797284",
+      "account": "thsottiaux",
+      "text": "I did try Neon",
+      "createdAt": "2026-12-02T04:21:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2127981425240797284",
+      "reasons": [
+        "上下文：回复 @CtrlAltDwayne「Complete lack of self-awareness over…」"
+      ],
+      "viaContext": false,
+      "inReplyTo": {
+        "account": "CtrlAltDwayne",
+        "id": "",
+        "text": "Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now."
+      },
+      "createdZones": {
+        "a": {
+          "label": "北京时间",
+          "zone": "Asia/Shanghai",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "12:21",
+          "text": "2026.12.02（周三）12:21",
+          "offset": "UTC+8"
+        },
+        "b": {
+          "label": "Tibo 当地时间",
+          "zone": "America/Los_Angeles",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "20:21",
+          "text": "2026.12.01（周二）20:21",
+          "offset": "UTC-8"
+        },
+        "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+      },
+      "level": "none",
+      "rejected": "无额度相关词",
+      "intent": 0,
+      "window": null,
+      "candidateWindow": null
+    },
+    {
+      "id": "2127979299307430090",
+      "account": "thsottiaux",
+      "text": "Actually haven't shipped that thing yet. Getting perfected",
+      "createdAt": "2026-12-02T04:12:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2127979299307430090",
+      "reasons": [
+        "含发布/宣传语境（下调置信度）",
+        "上下文：回复 @LinusMixson「This was about Dots lol…」"
+      ],
+      "viaContext": false,
+      "inReplyTo": {
+        "account": "LinusMixson",
+        "id": "",
+        "text": "This was about Dots lol"
+      },
+      "createdZones": {
+        "a": {
+          "label": "北京时间",
+          "zone": "Asia/Shanghai",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "12:12",
+          "text": "2026.12.02（周三）12:12",
+          "offset": "UTC+8"
+        },
+        "b": {
+          "label": "Tibo 当地时间",
+          "zone": "America/Los_Angeles",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "20:12",
+          "text": "2026.12.01（周二）20:12",
+          "offset": "UTC-8"
+        },
+        "diffText": "北京时间比 Tibo 当地时间快 16 小时"
+      },
+      "level": "none",
+      "rejected": "无额度相关词",
+      "intent": 0,
+      "window": null,
+      "candidateWindow": null
+    },
     {
       "id": "2127649979397525698",
       "account": "thsottiaux",
@@ -11781,333 +11911,155 @@
       "intent": 0,
       "window": null,
       "candidateWindow": null
-    },
-    {
-      "id": "2115289940233961584",
-      "account": "thsottiaux",
-      "text": "@poteto lend me some of your strength, there is still time",
-      "createdAt": "2026-10-28T03:49:56.000Z",
-      "url": "https://x.com/thsottiaux/status/2115289940233961584",
-      "reasons": [
-        "上下文：回复 @TokenGremlin「ChatGPT Pro users, don't forget that…」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "TokenGremlin",
-        "id": "",
-        "text": "ChatGPT Pro users, don't forget that your usage limits are getting cut in half in just 3 days. Terrible news to be reminded of, of course. And the only way OpenAI can make this whole situation any less awful is by releasing a model that's as good as or better than Opus 5.5,"
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.28",
-          "weekday": "周三",
-          "time": "11:49",
-          "text": "2026.10.28（周三）11:49",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.27",
-          "weekday": "周二",
-          "time": "20:49",
-          "text": "2026.10.27（周二）20:49",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "none",
-      "rejected": "无额度相关词",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": null
-    },
-    {
-      "id": "2115272201922572627",
-      "account": "thsottiaux",
-      "text": "What's going on",
-      "createdAt": "2026-10-28T02:39:27.000Z",
-      "url": "https://x.com/thsottiaux/status/2115272201922572627",
-      "reasons": [
-        "上下文：回复 @Xanderwow_A「Perhaps, in another universe, their …」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "Xanderwow_A",
-        "id": "",
-        "text": "Perhaps, in another universe, their story is about more than Reset, Bot, and Code."
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.28",
-          "weekday": "周三",
-          "time": "10:39",
-          "text": "2026.10.28（周三）10:39",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.27",
-          "weekday": "周二",
-          "time": "19:39",
-          "text": "2026.10.27（周二）19:39",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "none",
-      "rejected": "无额度相关词",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": null
-    },
-    {
-      "id": "2115148258372964831",
-      "account": "thsottiaux",
-      "text": "A sign of great things to come",
-      "createdAt": "2026-10-27T18:26:57.000Z",
-      "url": "https://x.com/thsottiaux/status/2115148258372964831",
-      "reasons": [
-        "上下文：回复 @BrenBuilds「GPT-6.1 Terra fixed all 20 bugs in m…」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "BrenBuilds",
-        "id": "",
-        "text": "GPT-6.1 Terra fixed all 20 bugs in my app for about $.06 a run GPT-6.1 SOL did the same for $.22 and opus 5.5 for $.78 GPT-6 Luna and Haiku 5.5 cost less but missed bugs in every run"
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.28",
-          "weekday": "周三",
-          "time": "02:26",
-          "text": "2026.10.28（周三）02:26",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.27",
-          "weekday": "周二",
-          "time": "11:26",
-          "text": "2026.10.27（周二）11:26",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "none",
-      "rejected": "无额度相关词",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": null
-    },
-    {
-      "id": "2114922374978277786",
-      "account": "thsottiaux",
-      "text": "Interesting",
-      "createdAt": "2026-10-27T03:29:22.000Z",
-      "url": "https://x.com/thsottiaux/status/2114922374978277786",
-      "reasons": [
-        "上下文：回复 @TokenGremlin「I have no idea what OpenAI did with …」"
-      ],
-      "viaContext": false,
-      "inReplyTo": {
-        "account": "TokenGremlin",
-        "id": "",
-        "text": "I have no idea what OpenAI did with GPT-6.1 Terra, but this thing runs like it's in Ultrafast mode when you enable Fast. And even at normal speed, it's ridiculously fast. I genuinely wasn't expecting this. It caught me completely off guard, and I think OpenAI has pulled off some"
-      },
-      "createdZones": {
-        "a": {
-          "label": "北京时间",
-          "zone": "Asia/Shanghai",
-          "date": "2026.10.27",
-          "weekday": "周二",
-          "time": "11:29",
-          "text": "2026.10.27（周二）11:29",
-          "offset": "UTC+8"
-        },
-        "b": {
-          "label": "Tibo 当地时间",
-          "zone": "America/Los_Angeles",
-          "date": "2026.10.26",
-          "weekday": "周一",
-          "time": "20:29",
-          "text": "2026.10.26（周一）20:29",
-          "offset": "UTC-7"
-        },
-        "diffText": "北京时间比 Tibo 当地时间快 15 小时"
-      },
-      "level": "none",
-      "rejected": "无额度相关词",
-      "intent": 0,
-      "window": null,
-      "candidateWindow": null
     }
   ],
   "hypothesis": {
-    "dayNum": 20788,
-    "day": "2026.12.01（周二）",
-    "precision": "instant",
+    "dayNum": 20789,
+    "day": "2026.12.02（周三）",
+    "precision": "day",
     "window": {
-      "from": "2026-12-02T00:00:00.000Z",
-      "to": "2026-12-02T00:59:00.000Z",
-      "dayNum": 20788,
-      "fromTs": 1796169600000,
-      "toTs": 1796173140000,
+      "from": "2026-12-02T08:00:00.000Z",
+      "to": "2026-12-03T07:59:00.000Z",
+      "dayNum": 20789,
+      "fromTs": 1796198400000,
+      "toTs": 1796284740000,
       "userFrom": {
         "y": "2026",
         "m": "12",
         "d": "02",
-        "hh": "08",
+        "hh": "16",
         "mm": "00",
         "weekdayCN": "周三"
       },
-      "sourceZone": "2026.12.01（周二）16:00",
-      "userZone": "2026.12.02（周三）08:00",
-      "openText": "2026.12.02（周三）08:00",
-      "rangeNote": "",
-      "crossesUserDay": false,
+      "sourceZone": "2026.12.02（周三） 全天",
+      "userZone": "2026.12.02（周三）16:00 起",
+      "openText": "2026.12.02（周三）16:00",
+      "rangeNote": "窗口到北京 2026.12.03（周四）15:59 为止",
+      "crossesUserDay": true,
       "zones": {
         "a": {
           "label": "北京时间",
           "zone": "Asia/Shanghai",
           "date": "2026.12.02",
           "weekday": "周三",
-          "time": "08:00",
-          "text": "2026.12.02（周三）08:00",
+          "time": "16:00",
+          "text": "2026.12.02（周三）16:00",
           "offset": "UTC+8"
         },
         "b": {
           "label": "Tibo 当地时间",
           "zone": "America/Los_Angeles",
-          "date": "2026.12.01",
-          "weekday": "周二",
-          "time": "16:00",
-          "text": "2026.12.01（周二）16:00",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "00:00",
+          "text": "2026.12.02（周三）00:00",
           "offset": "UTC-8"
         },
         "diffHours": 16,
         "diffText": "北京时间比 Tibo 当地时间快 16 小时"
       },
-      "precision": "instant"
+      "precision": "day"
     },
     "counts": {
       "hard": 1,
       "soft": 0,
-      "clockHints": 1,
-      "clockAdopted": 1
+      "clockHints": 0,
+      "clockAdopted": 0
     },
     "evidence": [
       {
-        "id": "2127647342405054646",
-        "createdAt": "2026-12-01T06:13:50.000Z",
-        "text": "Global reset tomorrow around 4pm PST. We're so back",
-        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "id": "2127987172976529572",
+        "createdAt": "2026-12-02T04:44:12.000Z",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
         "via": "原创",
         "weight": "hard",
         "contributes": "承诺了这一天",
-        "timeWord": "4pm",
-        "precision": "instant",
+        "timeWord": "tomorrow",
+        "precision": "day",
         "ambiguous": false,
         "note": null,
-        "from": "2026-12-02T00:00:00.000Z",
-        "to": "2026-12-02T00:59:00.000Z"
+        "from": "2026-12-02T08:00:00.000Z",
+        "to": "2026-12-03T07:59:00.000Z"
       }
     ],
-    "clockHints": [
-      {
-        "word": "4pm",
-        "from": "2026-12-02T00:00:00.000Z",
-        "to": "2026-12-02T00:59:00.000Z",
-        "adopted": true,
-        "why": "本条含额度承诺",
-        "ambiguous": false,
-        "id": "2127647342405054646",
-        "via": "原创"
-      }
-    ]
+    "clockHints": []
   },
   "forecasts": [
     {
       "level": "explicit",
       "manual": false,
-      "day": "2026.12.01（周二）",
-      "precision": "instant",
+      "day": "2026.12.02（周三）",
+      "precision": "day",
       "window": {
-        "from": "2026-12-02T00:00:00.000Z",
-        "to": "2026-12-02T00:59:00.000Z",
-        "dayNum": 20788,
-        "fromTs": 1796169600000,
-        "toTs": 1796173140000,
+        "from": "2026-12-02T08:00:00.000Z",
+        "to": "2026-12-03T07:59:00.000Z",
+        "dayNum": 20789,
+        "fromTs": 1796198400000,
+        "toTs": 1796284740000,
         "userFrom": {
           "y": "2026",
           "m": "12",
           "d": "02",
-          "hh": "08",
+          "hh": "16",
           "mm": "00",
           "weekdayCN": "周三"
         },
-        "sourceZone": "2026.12.01（周二）16:00",
-        "userZone": "2026.12.02（周三）08:00",
-        "openText": "2026.12.02（周三）08:00",
-        "rangeNote": "",
-        "crossesUserDay": false,
+        "sourceZone": "2026.12.02（周三） 全天",
+        "userZone": "2026.12.02（周三）16:00 起",
+        "openText": "2026.12.02（周三）16:00",
+        "rangeNote": "窗口到北京 2026.12.03（周四）15:59 为止",
+        "crossesUserDay": true,
         "zones": {
           "a": {
             "label": "北京时间",
             "zone": "Asia/Shanghai",
             "date": "2026.12.02",
             "weekday": "周三",
-            "time": "08:00",
-            "text": "2026.12.02（周三）08:00",
+            "time": "16:00",
+            "text": "2026.12.02（周三）16:00",
             "offset": "UTC+8"
           },
           "b": {
             "label": "Tibo 当地时间",
             "zone": "America/Los_Angeles",
-            "date": "2026.12.01",
-            "weekday": "周二",
-            "time": "16:00",
-            "text": "2026.12.01（周二）16:00",
+            "date": "2026.12.02",
+            "weekday": "周三",
+            "time": "00:00",
+            "text": "2026.12.02（周三）00:00",
             "offset": "UTC-8"
           },
           "diffHours": 16,
           "diffText": "北京时间比 Tibo 当地时间快 16 小时"
         },
-        "precision": "instant"
+        "precision": "day"
       },
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
       "reasons": [
         "命中重置词 reset",
+        "命中「新额度」类词 fresh/new/top up",
         "含未来语气"
       ],
       "timeNote": "",
-      "createdAt": "2026-12-01T06:13:50.000Z",
+      "createdAt": "2026-12-02T04:44:12.000Z",
       "createdZones": {
         "a": {
           "label": "北京时间",
           "zone": "Asia/Shanghai",
-          "date": "2026.12.01",
-          "weekday": "周二",
-          "time": "14:13",
-          "text": "2026.12.01（周二）14:13",
+          "date": "2026.12.02",
+          "weekday": "周三",
+          "time": "12:44",
+          "text": "2026.12.02（周三）12:44",
           "offset": "UTC+8"
         },
         "b": {
           "label": "Tibo 当地时间",
           "zone": "America/Los_Angeles",
-          "date": "2026.11.30",
-          "weekday": "周一",
-          "time": "22:13",
-          "text": "2026.11.30（周一）22:13",
+          "date": "2026.12.01",
+          "weekday": "周二",
+          "time": "20:44",
+          "text": "2026.12.01（周二）20:44",
           "offset": "UTC-8"
         },
         "diffText": "北京时间比 Tibo 当地时间快 16 小时"
@@ -12115,37 +12067,26 @@
       "sources": 1,
       "evidence": [
         {
-          "id": "2127647342405054646",
-          "createdAt": "2026-12-01T06:13:50.000Z",
-          "text": "Global reset tomorrow around 4pm PST. We're so back",
-          "url": "https://x.com/thsottiaux/status/2127647342405054646",
+          "id": "2127987172976529572",
+          "createdAt": "2026-12-02T04:44:12.000Z",
+          "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+          "url": "https://x.com/thsottiaux/status/2127987172976529572",
           "via": "原创",
           "weight": "hard",
           "contributes": "承诺了这一天",
-          "timeWord": "4pm",
-          "precision": "instant",
+          "timeWord": "tomorrow",
+          "precision": "day",
           "ambiguous": false,
           "note": null,
-          "from": "2026-12-02T00:00:00.000Z",
-          "to": "2026-12-02T00:59:00.000Z"
+          "from": "2026-12-02T08:00:00.000Z",
+          "to": "2026-12-03T07:59:00.000Z"
         }
       ],
       "counts": {
         "hard": 1,
         "soft": 0
       },
-      "clockHints": [
-        {
-          "word": "4pm",
-          "from": "2026-12-02T00:00:00.000Z",
-          "to": "2026-12-02T00:59:00.000Z",
-          "adopted": true,
-          "why": "本条含额度承诺",
-          "ambiguous": false,
-          "id": "2127647342405054646",
-          "via": "原创"
-        }
-      ]
+      "clockHints": []
     },
     {
       "level": "explicit",
@@ -12314,12 +12255,12 @@
     }
   ],
   "counts": {
-    "scanned": 500,
+    "scanned": 492,
     "explicit": 6,
-    "occurred": 10,
-    "hint": 57,
-    "none": 412,
-    "rejected": 412
+    "occurred": 9,
+    "hint": 55,
+    "none": 406,
+    "rejected": 406
   },
   "truncated": true
 }
