@@ -1,6 +1,56 @@
 {
   "tweets": [
     {
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "created_at": "2026-12-03T07:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "author_verified": true,
+      "kind": "reset",
+      "account": "thsottiaux",
+      "role": "post",
+      "foundVia": "timeline-browser",
+      "first_seen": "2026-12-03T09:33:53.620Z"
+    },
+    {
+      "id": "2128319517700841793",
+      "text": "Don't forget the icecream",
+      "created_at": "2026-12-03T02:44:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2128319517700841793",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "RuhanPonnada",
+        "id": "",
+        "text": "Dots meet @DoorDash , @DoorDash meet my dot ru Ru just placed lunch from the best meal in SF: chicken biryani from aaha gonna be in a coma post lunch tho",
+        "created_at": "2026-12-02T21:53:42.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-03T09:33:53.620Z"
+    },
+    {
+      "id": "2128316342713385357",
+      "text": "yw @poteto",
+      "created_at": "2026-12-03T02:32:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2128316342713385357",
+      "author_verified": true,
+      "inReplyTo": {
+        "account": "poteto",
+        "id": "",
+        "text": "thanks @thsottiaux",
+        "created_at": "2026-12-03T00:00:36.000Z",
+        "url": ""
+      },
+      "kind": "other",
+      "account": "thsottiaux",
+      "role": "reply",
+      "foundVia": "with-replies",
+      "first_seen": "2026-12-03T09:33:53.620Z"
+    },
+    {
       "id": "2128238343527989714",
       "text": "At least we break things less",
       "created_at": "2026-12-02T21:22:16.000Z",
@@ -12832,7 +12882,7 @@
       "first_seen": "2026-09-22T03:16:19.218Z"
     }
   ],
-  "updated_at": "2026-12-02T22:01:32.464Z",
+  "updated_at": "2026-12-03T09:33:53.622Z",
   "source": "browser",
   "coverage_since": "2026-10-24T06:06:16.000Z"
 }
